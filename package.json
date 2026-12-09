@@ -1,0 +1,1 @@
+{"description":"DekhoFlix drama API — latest Hindi/Urdu dubbed drama episodes from YouTube RSS feeds","engines":{"node":">=18"},"main":"api/index.js","name":"dekhoflix-drama-api","private":true,"version":"1.0.0"}
